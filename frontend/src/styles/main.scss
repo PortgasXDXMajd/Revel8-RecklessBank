@@ -1,0 +1,28 @@
+:root { font-synthesis: none; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(820px 460px at 90% -10%, rgba(255, 122, 26, 0.12), transparent 60%),
+    radial-gradient(1100px 680px at 8% -6%, rgba(86, 194, 255, 0.06), transparent 55%),
+    var(--color-bg, #0a0b0d);
+  background-attachment: fixed;
+  color: var(--color-text, #f4f2ec);
+  font-family: var(--font-sans, 'Inter', system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display, 'Space Grotesk', 'Inter', system-ui, sans-serif);
+  letter-spacing: -0.015em;
+}
+
+.scroll-feed {
+  max-height: 280px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar { width: 8px; }
+  &::-webkit-scrollbar-thumb { background: var(--color-line); border-radius: 999px; }
+  &::-webkit-scrollbar-thumb:hover { background: var(--color-accent); }
+}

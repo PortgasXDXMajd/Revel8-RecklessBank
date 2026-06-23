@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./backend
+    container_name: fr-bank-backend
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/api/accounts"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 20s
+
+  frontend:
+    build: ./frontend
+    container_name: fr-bank-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_started

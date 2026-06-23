@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: fast-reckless-bank
+  mvc:
+    problemdetails:
+      enabled: false
+
+logging:
+  level:
+    com.fastreckless.bank: INFO
